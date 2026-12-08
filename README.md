@@ -4,8 +4,7 @@ This repository holds the code and data for the computational part of:
 
 > P. S. Dhavale, P. Patil, A. A. Dhere, H. A. Patil, P. B. Nazare, N. M. More.
 > *Ultrasound-Assisted Stöber Synthesis of Amorphous Silica Spheres: Effect of TEOS
-> Concentration on Yield, Particle Size and Colloidal Stability.* (submitted to the
-> Journal of Sol-Gel Science and Technology)
+> Concentration on Yield, Particle Size and Colloidal Stability.* 
 
 Running it reproduces every calculated number, Figs. 2 and 8, and the figures in
 Online Resources 1 and 2.
