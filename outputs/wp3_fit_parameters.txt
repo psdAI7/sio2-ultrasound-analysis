@@ -1,0 +1,4 @@
+Model A fit (Giesche 1994 Table 1, n=29):
+ ln A = 0.953, water order a = 1.185 +/- 0.120, NH3 order b = 0.856 +/- 0.106, Ea = 27.30 +/- 3.65 kJ/mol, R2 = 0.898
+Induction time fit: ln A = 2.814, a = -1.296, b = -0.831, E = -13.74 kJ/mol, R2 = 0.964
+Giesche (1994) reported orders: water 1.18, NH3 0.97, Ea 27 kJ/mol

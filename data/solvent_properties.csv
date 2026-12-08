@@ -1,0 +1,9 @@
+# Liquid properties at 25 C. Pure liquids: approximate CRC Handbook of Chemistry and Physics values.
+# "reaction_mixture" (about 58 wt% ethanol in water, as used in this study) is an ASSUMED estimate
+# interpolated from ethanol-water literature trends; it is run with a +/- band in the sensitivity study.
+name,density_kg_m3,viscosity_Pa_s,surface_tension_N_m,vapour_pressure_Pa,sound_speed_m_s,assumed
+water,997,0.000890,0.0720,3169,1497,no
+ethanol,785,0.001074,0.0220,7870,1143,no
+methanol,787,0.000544,0.0221,16940,1103,no
+isopropanol,781,0.002040,0.0210,6050,1139,no
+reaction_mixture,895,0.002200,0.0270,7000,1450,yes
